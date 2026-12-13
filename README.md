@@ -414,3 +414,13 @@ QUENNE does not replace infrastructure — it makes infrastructure intelligent.
 ![License](https://img.shields.io/badge/License-QIL_Research-yellow)
 
 
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. COMPREHENSIVE DEEP DIVE`
+2. `2. COMPREHENSIVE TECHNICAL SPECIFICATION`
+3. `3. TECHNICAL IMPLEMENTATION`
+4. `4. WHITEPAPER`
+5. `5. COMPLETE PROJECT PACKAGE`
